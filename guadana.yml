@@ -1,0 +1,10 @@
+items:
+  nightbreak:guadana:
+    material: diamond_sword
+    data:
+      item_name: "<blue>Doom Harbinger"
+      lore:
+        - "<!i><red>123"
+    model:
+      type: minecraft:model
+      path: nightbreak:item/guadana

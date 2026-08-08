@@ -1,0 +1,10 @@
+items:
+  nightbreak:martillo:
+    material: trident
+    data:
+      item_name: "<blue>Mjölnir"
+      lore:
+        - "<!i><red>123"
+    model:
+      type: minecraft:model
+      path: nightbreak:item/martillo
